@@ -1,4 +1,4 @@
-**# Phoenix**
+# **Phoenix**
 
 ## Introduction
 ## Consensus Algorithm
