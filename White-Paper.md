@@ -1,7 +1,7 @@
 # Phoenix
 
-## ## Introduction
-## ## Consensus Algorithm
+## Introduction
+## Consensus Algorithm
 ## World State
 ## Token Base
 ## Sharding
