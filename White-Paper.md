@@ -5,6 +5,7 @@
 1. Mining
 2. Buy it at Centralized exchanges
 3. Belong to mining pool
+
  No.1 is trustless but difficult because of mining war. 
 
 ## Consensus Algorithm
